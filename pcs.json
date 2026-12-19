@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:43:47.944180+00:00",
+  "updated_at": "2026-12-19T05:17:47.952499+00:00",
   "items": [
     {
       "id": "r7-5700x-rtx3070-1167067861",
@@ -23,7 +23,7 @@
         "Plataforma B550",
         "Configuración equilibrada"
       ],
-      "last_checked": "2026-12-18T23:43:44.314831+00:00"
+      "last_checked": "2026-12-19T05:17:43.074373+00:00"
     },
     {
       "id": "i5-12400f-rtx3070-630",
@@ -116,7 +116,7 @@
         "Buen consumo",
         "Historial corto del vendedor"
       ],
-      "last_checked": "2026-12-18T23:43:45.529583+00:00"
+      "last_checked": "2026-12-19T05:17:44.932829+00:00"
     },
     {
       "id": "i5-12400f-3060ti-1109184957",
@@ -139,7 +139,7 @@
         "Precio competitivo",
         "Fuente menos recomendable que Corsair/NZXT"
       ],
-      "last_checked": "2026-12-18T23:43:46.744018+00:00"
+      "last_checked": "2026-12-19T05:17:46.752308+00:00"
     }
   ]
 }
